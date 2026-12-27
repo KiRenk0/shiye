@@ -39,6 +39,9 @@
 <li>检查更新和下载安装包：GitHub。启动时会自动检查，可在「更多」里关闭</li>
 <li>更新 ISBN 号段表：国际 ISBN 中心</li>
 <li>查词与翻译：导入的离线词典完全在本机查询；仅当你主动选择外部应用或网页时，才传出所选词</li>
+<li>OPDS 书库与网页存成书：仅在你主动连接或保存链接时直接访问对应地址；OPDS 凭据加密保存在本机，不同步、不备份</li>
+<li>书单与笔记导入：仅读取你选择的本机导出文件，不登录也不抓取外部网站</li>
+<li>可选 AI 阅读助手（安卓 2.0 起）：默认关闭；开启并填写你自己的接口地址、模型和密钥后，每次发送前都会展示即将发送的内容，确认后才直接发往你配置的地址。API 密钥加密保存在本机 Keystore，不进入同步清单、备份或日志</li>
 <li>朗读：由系统的语音引擎完成，部分引擎会联网</li>
 </ul>
 
@@ -68,7 +71,7 @@
 </ul>
 <p>Shuye's use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Other services</h2>
-<p>If you sync to another service, the same content goes directly to the location you choose, including any e-book files you choose to upload. Those files are not encrypted, and anyone with access to that location can open them. Book lookup, cover downloads, exchange rates, ISBN range updates, external dictionary or web lookup and update checks connect directly to the services that provide them, which can see your IP address and the query. Imported offline dictionaries work entirely on your device, and selected words are sent to external apps or web services only when you choose them. The automatic update check can be turned off in the app. Read-aloud uses the system speech engine, and some engines go online.</p>
+<p>If you sync to another service, the same content goes directly to the location you choose, including any e-book files you choose to upload. Those files are not encrypted, and anyone with access to that location can open them. Book lookup, cover downloads, exchange rates, ISBN range updates, external dictionary or web lookup, OPDS catalogs, saving web articles and update checks connect directly to the services or URLs you choose, which can see your IP address and the query. Imported offline dictionaries work entirely on your device, and selected words are sent to external apps or web services only when you choose them. Book list and note imports read only local exported files and do not scrape external sites. Optional AI reading features (Android 2.0+) are off by default; when enabled, requests go directly to the endpoint you configure only after you preview and confirm the prompt, and your API key is stored encrypted in the device Keystore (never synced, backed up or logged). The automatic update check can be turned off in the app. Read-aloud uses the system speech engine, and some engines go online.</p>
 <h2>Device permissions and barcode scanning</h2>
 <p>The camera is used to scan barcodes and photograph covers; barcodes are recognised on the device. File access is used to find and open e-books. Notifications are used for loan reminders, read-aloud controls and Android file transfers. Biometric unlock is handled by the operating system.</p>
 <p>The Android version scans barcodes with Google ML Kit. Images are not uploaded, but the component sends Google the device model, system and app versions, performance metrics, error codes and a per-installation identifier that does not identify you. Google uses these for diagnostics and usage analytics. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google's disclosure</a>.</p>
