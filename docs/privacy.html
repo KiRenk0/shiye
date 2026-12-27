@@ -19,7 +19,7 @@
 <h2>Google 用户数据</h2>
 <ul>
 <li><strong>访问什么</strong>：只申请 <code>drive.file</code> 权限，只能访问数页自己在你的 Google Drive 里建立的文件，看不到其他文件。</li>
-<li><strong>用来做什么</strong>：只用于在你的设备之间同步和恢复书库。存入的内容包括书目与封面、位置与标签、购书与借阅信息（含你填写的借阅人姓名）、待购清单、盘点记录、智能书架、阅读进度、书签与笔记，以及书源设置。电子书文件不会上传。</li>
+<li><strong>用来做什么</strong>：只用于在你的设备之间同步和恢复书库。存入的内容包括书目与封面、位置与标签、购书与借阅信息（含你填写的借阅人姓名）、待购清单、盘点记录、智能书架、阅读进度、书签与笔记、阅读时长与活动记录，以及书源设置。阅读时长与活动记录附有一个随机生成的设备标识，只用来区分记录来自哪台设备，不含机型或个人信息；可以在「云同步」里关闭「合并各设备的阅读时长」，关闭后不再上传。电子书文件不会上传。</li>
 <li><strong>怎样保存</strong>：登录令牌加密保存在设备上，只用于直接连接 Google。应用看不到你的 Google 密码。</li>
 <li><strong>与谁共享</strong>：不与任何人共享，不出售，不用于广告，也不用于训练人工智能模型。开发者无法查看这些数据。</li>
 <li><strong>怎样撤回和删除</strong>：在 <a href="https://myaccount.google.com/connections">Google 帐号的第三方连接</a>里移除数页，即可撤回授权。同步文件存放在你的 Drive 里，可以随时自行删除。卸载应用会删除它在设备上的书库；在 iOS 上，登录令牌可能仍留在系统钥匙串里，撤回授权后即失效。</li>
@@ -57,7 +57,7 @@
 <h2>Google user data</h2>
 <ul>
 <li><strong>Access</strong>: the app requests only the <code>drive.file</code> scope. It can access only files it creates in your Google Drive.</li>
-<li><strong>Use</strong>: solely to sync and restore your library across your devices. The files contain book details and covers, locations and tags, purchase and loan records (including borrower names you enter), your wishlist, inventory records, smart shelves, reading progress, bookmarks and notes, and book source settings. E-book files are not uploaded.</li>
+<li><strong>Use</strong>: solely to sync and restore your library across your devices. The files contain book details and covers, locations and tags, purchase and loan records (including borrower names you enter), your wishlist, inventory records, smart shelves, reading progress, bookmarks and notes, reading time and activity records, and book source settings. Reading time and activity records carry a randomly generated device identifier that only tells your devices apart; it contains no device model or personal information. You can turn off merging reading time across devices in the sync settings, after which these records are no longer uploaded. E-book files are not uploaded.</li>
 <li><strong>Storage</strong>: sign-in tokens are encrypted on your device and used only to connect directly to Google. The app never sees your Google password.</li>
 <li><strong>Sharing</strong>: the data is not shared with anyone, sold, used for advertising, or used to train AI models. The developer cannot access it.</li>
 <li><strong>Revoking and deleting</strong>: remove the app under <a href="https://myaccount.google.com/connections">your Google Account's third-party connections</a> to revoke access. You can delete the sync files from your Drive at any time. Uninstalling the app deletes its library from the device. On iOS, the sign-in token may remain in the system keychain; it stops working once access is revoked.</li>
